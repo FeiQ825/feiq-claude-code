@@ -222,7 +222,7 @@ export function MCPListPanel({
       <McpParsingWarnings />
 
       <Dialog
-        title="Manage MCP servers"
+        title="管理 MCP 服务器"
         subtitle={`${totalServers} ${plural(totalServers, 'server')}`}
         onCancel={handleCancel}
         hideInputGuide

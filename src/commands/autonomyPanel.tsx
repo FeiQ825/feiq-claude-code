@@ -38,72 +38,72 @@ function AutonomyPanel({ onDone }: { onDone: LocalJSXCommandOnDone }): React.Rea
     const base: AutonomyAction[] = [
       {
         label: 'Overview',
-        description: 'Show run and flow counts plus the latest automatic activity',
+        description: '显示运行与流程数量以及最新自动活动',
         run: () => getAutonomyStatusText(),
       },
       {
         label: 'Full deep status',
-        description: 'Print every local autonomy surface in one diagnostic report',
+        description: '在一份诊断报告中打印所有本地自主功能',
         run: () => getAutonomyStatusText({ deep: true }),
       },
       {
         label: 'Auto mode',
-        description: 'Check whether auto permission mode is available and why',
+        description: '检查自动权限模式是否可用及原因',
         run: () => getAutonomyDeepSectionText('auto-mode'),
       },
       {
         label: 'Runs summary',
-        description: 'Show queued/running/completed/failed run totals and latest run',
+        description: '显示排队/运行中/已完成/失败的运行总数和最新运行',
         run: () => getAutonomyDeepSectionText('runs'),
       },
       {
         label: 'Recent runs',
-        description: 'List recent autonomy run IDs, triggers, statuses, and prompts',
+        description: '列出最近的自主运行 ID、触发器、状态和提示词',
         run: () => getAutonomyCommandText('runs 10'),
       },
       {
         label: 'Flows summary',
-        description: 'Show managed flow totals across queued/running/waiting states',
+        description: '显示托管流程在排队/运行/等待状态下的总数',
         run: () => getAutonomyDeepSectionText('flows'),
       },
       {
         label: 'Recent flows',
-        description: 'List recent managed flow IDs, status, current step, and goal',
+        description: '列出最近托管流程的 ID、状态、当前步骤和目标',
         run: () => getAutonomyCommandText('flows 10'),
       },
       {
         label: 'Cron',
-        description: 'Show scheduled autonomy jobs, durability, recurrence, and next run',
+        description: '显示定时自主任务、持久性、重复周期和下次运行',
         run: () => getAutonomyDeepSectionText('cron'),
       },
       {
         label: 'Workflow runs',
-        description: 'Show persisted WorkflowTool runs and their current workflow step',
+        description: '显示持久化的 WorkflowTool 运行及其当前工作流步骤',
         run: () => getAutonomyDeepSectionText('workflow-runs'),
       },
       {
         label: 'Teams',
-        description: 'Show Agent Teams, teammate backends, activity, and open tasks',
+        description: '显示代理团队、队友后端、活动和待处理任务',
         run: () => getAutonomyDeepSectionText('teams'),
       },
       {
         label: 'Pipes',
-        description: 'Show UDS/named-pipe and LAN registry for terminal messaging',
+        description: '显示用于终端消息的 UDS/命名管道和局域网注册表',
         run: () => getAutonomyDeepSectionText('pipes'),
       },
       {
         label: 'Runtime',
-        description: 'Show daemon state and live background or interactive sessions',
+        description: '显示守护进程状态和活跃的后台或交互会话',
         run: () => getAutonomyDeepSectionText('runtime'),
       },
       {
         label: 'Remote Control',
-        description: 'Show bridge mode, base URL, token presence, and entitlement note',
+        description: '显示桥接模式、基础 URL、token 状态和授权说明',
         run: () => getAutonomyDeepSectionText('remote-control'),
       },
       {
         label: 'RemoteTrigger',
-        description: 'Show recent remote trigger audit records, failures, and latest call',
+        description: '显示最近的远程触发审计记录、失败和最新调用',
         run: () => getAutonomyDeepSectionText('remote-trigger'),
       },
     ];

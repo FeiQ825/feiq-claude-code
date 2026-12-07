@@ -76,36 +76,36 @@ const MENU: Array<{
   label: string;
   description: string;
 }> = [
-  { kind: 'list', label: 'List', description: 'Show all stores' },
+  { kind: 'list', label: 'List', description: '显示所有存储' },
   {
     kind: 'create',
     label: 'Create',
-    description: 'Create a new memory store',
+    description: '创建新的记忆存储',
   },
   {
     kind: 'store',
     label: 'Store',
-    description: 'Write an entry: store name + key + value',
+    description: '写入条目：存储名 + key + 值',
   },
   {
     kind: 'fetch',
     label: 'Fetch',
-    description: 'Read an entry by store name + key',
+    description: '按存储名 + key 读取条目',
   },
   {
     kind: 'entries',
     label: 'Entries',
-    description: 'List entry keys in a store',
+    description: '列出存储中的条目键',
   },
   {
     kind: 'archive',
     label: 'Archive',
-    description: 'Archive a store (rename to *.archived)',
+    description: '归档存储（重命名为 *.archived）',
   },
   {
     kind: 'about',
     label: 'About',
-    description: 'Show command syntax',
+    description: '显示命令语法',
   },
 ];
 

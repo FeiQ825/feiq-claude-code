@@ -168,7 +168,7 @@ mockModulePreservingExports('../../../utils/sessionStorage.ts', {
 const mockGetCommands = mock(async () => [
   {
     name: 'commit',
-    description: 'Create a git commit',
+    description: '创建 git 提交',
     type: 'prompt',
     userInvocable: true,
     isHidden: false,

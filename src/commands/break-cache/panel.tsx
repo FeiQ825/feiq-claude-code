@@ -25,27 +25,27 @@ function BreakCachePanel({ onDone }: { onDone: LocalJSXCommandOnDone }): React.R
     () => [
       {
         label: 'Status',
-        description: 'Show pending marker, always mode, and break count',
+        description: '显示待处理标记、始终模式和中断次数',
         run: () => void runBreakCacheAction('status', onDone),
       },
       {
         label: 'Once',
-        description: 'Break prompt cache on the next API call only',
+        description: '仅在下次 API 调用时中断提示缓存',
         run: () => void runBreakCacheAction('once', onDone),
       },
       {
         label: 'Always',
-        description: 'Break prompt cache on every API call',
+        description: '每次 API 调用都中断提示缓存',
         run: () => void runBreakCacheAction('always', onDone),
       },
       {
         label: 'Off',
-        description: 'Disable always mode and clear pending once marker',
+        description: '禁用始终模式并清除待处理标记',
         run: () => void runBreakCacheAction('off', onDone),
       },
       {
         label: 'Clear Once',
-        description: 'Cancel the pending one-time cache break',
+        description: '取消待处理的一次性缓存中断',
         run: () => void runBreakCacheAction('--clear', onDone),
       },
     ],

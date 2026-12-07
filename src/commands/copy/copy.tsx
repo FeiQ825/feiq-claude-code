@@ -135,7 +135,7 @@ function CopyPicker({ fullText, codeBlocks, messageAge, onDone }: PickerProps): 
     {
       label: 'Always copy full response',
       value: 'always' as const,
-      description: 'Skip this picker in the future (revert via /config)',
+      description: '以后跳过此选择器（可通过 /config 恢复）',
     },
   ];
 

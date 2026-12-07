@@ -78,22 +78,22 @@ function SkillSearchPanel({ onDone }: { onDone: LocalJSXCommandOnDone }): React.
     () => [
       {
         label: 'Status',
-        description: 'Show whether automatic skill matching is active',
+        description: '显示自动技能匹配是否启用',
         run: () => Promise.resolve(getStatusText()),
       },
       {
         label: 'Start',
-        description: 'Enable automatic skill matching for this session',
+        description: '为本次会话启用自动技能匹配',
         run: startSkillSearch,
       },
       {
         label: 'Stop',
-        description: 'Disable automatic skill matching for this session',
+        description: '为本次会话禁用自动技能匹配',
         run: stopSkillSearch,
       },
       {
         label: 'About',
-        description: 'How automatic skill matching works',
+        description: '自动技能匹配的工作原理',
         run: () => Promise.resolve(ABOUT_TEXT),
       },
     ],

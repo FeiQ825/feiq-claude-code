@@ -34,16 +34,16 @@ type ViewState = { kind: 'main' } | { kind: 'config'; adapter: AdapterMeta };
 // ── Data ───────────────────────────────────────────────────────────────────
 
 const SEARCH_ADAPTERS: AdapterMeta[] = [
-  { key: 'tavily', label: 'Tavily', description: 'Tavily Search API (default)', hasConfig: true },
-  { key: 'api', label: 'Anthropic API', description: 'Anthropic server-side web search', hasConfig: false },
-  { key: 'bing', label: 'Bing', description: 'Scrape Bing HTML results', hasConfig: false },
-  { key: 'brave', label: 'Brave', description: 'Brave Search API (needs API key)', hasConfig: true },
-  { key: 'exa', label: 'Exa', description: 'Exa AI search (MCP endpoint)', hasConfig: true },
+  { key: 'tavily', label: 'Tavily', description: 'Tavily 搜索 API（默认）', hasConfig: true },
+  { key: 'api', label: 'Anthropic API', description: 'Anthropic 服务端网页搜索', hasConfig: false },
+  { key: 'bing', label: 'Bing', description: '抓取 Bing HTML 结果', hasConfig: false },
+  { key: 'brave', label: 'Brave', description: 'Brave 搜索 API（需要 API key）', hasConfig: true },
+  { key: 'exa', label: 'Exa', description: 'Exa AI 搜索（MCP 端点）', hasConfig: true },
 ];
 
 const FETCH_ADAPTERS: AdapterMeta[] = [
-  { key: 'tavily', label: 'Tavily Extract', description: 'Use Tavily /extract (default)', hasConfig: true },
-  { key: 'http', label: 'HTTP Direct', description: 'Fetch URL directly via HTTP', hasConfig: true },
+  { key: 'tavily', label: 'Tavily Extract', description: '使用 Tavily /extract（默认）', hasConfig: true },
+  { key: 'http', label: 'HTTP Direct', description: '直接通过 HTTP 抓取 URL', hasConfig: true },
 ];
 
 // ── Config field definitions ───────────────────────────────────────────────

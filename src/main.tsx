@@ -4921,7 +4921,7 @@ async function run(): Promise<CommanderCommand> {
   const pluginCmd = program
     .command('plugin')
     .alias('plugins')
-    .description('Manage Claude Code plugins')
+    .description('管理 Claude Code 插件')
     .configureHelp(createSortedHelpConfig());
 
   pluginCmd

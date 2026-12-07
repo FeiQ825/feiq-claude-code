@@ -50,26 +50,26 @@ const VAULT_MENU: Array<{
   label: string;
   description: string;
 }> = [
-  { kind: 'list', label: 'List', description: 'Show stored secret keys' },
+  { kind: 'list', label: 'List', description: '显示已存储的密钥' },
   {
     kind: 'set',
     label: 'Set',
-    description: 'Store a secret: KEY + VALUE (input is masked)',
+    description: '存储密钥：KEY + VALUE（输入已隐藏）',
   },
   {
     kind: 'get',
     label: 'Get',
-    description: 'Look up a secret (returns masked preview)',
+    description: '查询密钥（返回隐藏预览）',
   },
   {
     kind: 'delete',
     label: 'Delete',
-    description: 'Delete a stored secret by KEY',
+    description: '按 KEY 删除已存储的密钥',
   },
   {
     kind: 'about',
     label: 'About',
-    description: 'Show command syntax',
+    description: '显示命令语法',
   },
 ];
 

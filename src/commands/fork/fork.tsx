@@ -48,7 +48,7 @@ export async function call(
       // description 只显示在底部 selector / BackgroundTasksDialog，保持简短标签
       // 即可；用户输入的 prompt 会作为第一条用户消息呈现在主视图里，这里不要
       // 重复显示。
-      description: 'forked from main',
+      description: '从主会话分叉',
     };
 
     // Call AgentTool with proper parameters:

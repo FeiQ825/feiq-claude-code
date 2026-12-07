@@ -3,8 +3,7 @@ import type { Command } from '../../commands.js'
 const artifacts = {
   type: 'local-jsx',
   name: 'artifacts',
-  description:
-    'List HTML artifacts uploaded to cloud-artifacts in this session',
+  description: '列出本次会话上传到 cloud-artifacts 的 HTML 产物',
   isEnabled: () => true,
   load: () => import('./artifacts.js'),
 } satisfies Command

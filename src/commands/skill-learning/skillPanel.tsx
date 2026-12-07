@@ -97,22 +97,22 @@ function SkillPanel({ onDone }: { onDone: LocalJSXCommandOnDone }): React.ReactN
     () => [
       {
         label: 'Status',
-        description: 'Show skill learning status for current project',
+        description: '显示当前项目的技能学习状态',
         run: getStatusText,
       },
       {
         label: 'Start',
-        description: 'Enable skill learning for this session',
+        description: '为本次会话启用技能学习',
         run: startSkillLearning,
       },
       {
         label: 'Stop',
-        description: 'Disable skill learning for this session',
+        description: '为本次会话禁用技能学习',
         run: stopSkillLearning,
       },
       {
         label: 'About',
-        description: 'Detailed description of skill learning features',
+        description: '技能学习功能的详细说明',
         run: () => Promise.resolve(ABOUT_TEXT),
       },
     ],

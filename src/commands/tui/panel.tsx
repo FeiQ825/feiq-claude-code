@@ -25,22 +25,22 @@ function TuiPanel({ onDone }: { onDone: LocalJSXCommandOnDone }): React.ReactNod
     () => [
       {
         label: 'Status',
-        description: 'Show marker and environment override state',
+        description: '显示标记与环境覆盖状态',
         run: () => void runTuiAction('status', onDone),
       },
       {
         label: 'Toggle',
-        description: 'Flip persisted TUI mode for the next session',
+        description: '为下次会话切换持久化 TUI 模式',
         run: () => void runTuiAction('toggle', onDone),
       },
       {
         label: 'On',
-        description: 'Enable flicker-free alternate-screen mode',
+        description: '启用无闪烁备用屏幕模式',
         run: () => void runTuiAction('on', onDone),
       },
       {
         label: 'Off',
-        description: 'Disable flicker-free alternate-screen mode',
+        description: '禁用无闪烁备用屏幕模式',
         run: () => void runTuiAction('off', onDone),
       },
     ],
