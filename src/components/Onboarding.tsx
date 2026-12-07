@@ -166,10 +166,7 @@ export function Onboarding({ onDone }: Props): React.ReactNode {
             <Text>
               For the optimal coding experience, enable the recommended settings
               <Newline />
-              for your terminal:{' '}
-              {env.terminal === 'Apple_Terminal'
-                ? 'Option+Enter for newlines and visual bell'
-                : 'Shift+Enter for newlines'}
+              for your terminal: {env.terminal === 'Apple_Terminal' ? 'Option+Enter 换行并响铃' : 'Shift+Enter 换行'}
             </Text>
             <Select
               options={[

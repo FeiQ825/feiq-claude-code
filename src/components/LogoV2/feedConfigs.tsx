@@ -20,10 +20,10 @@ export function createRecentActivityFeed(activities: LogOption[]): FeedConfig {
   });
 
   return {
-    title: 'Recent activity',
+    title: '最近活动',
     lines,
     footer: lines.length > 0 ? '/resume for more' : undefined,
-    emptyMessage: 'No recent activity',
+    emptyMessage: '暂无最近活动',
   };
 }
 
@@ -46,10 +46,10 @@ export function createWhatsNewFeed(releaseNotes: string[]): FeedConfig {
   const emptyMessage =
     process.env.USER_TYPE === 'ant'
       ? 'Unable to fetch latest claude-cli-internal commits'
-      : 'Check the Claude Code changelog for updates';
+      : '查看 Claude Code 更新日志';
 
   return {
-    title: process.env.USER_TYPE === 'ant' ? "What's new [ANT-ONLY: Latest CC commits]" : "What's new",
+    title: process.env.USER_TYPE === 'ant' ? "What's new [ANT-ONLY: Latest CC commits]" : '新功能',
     lines,
     footer: lines.length > 0 ? '/release-notes for more' : undefined,
     emptyMessage,
@@ -69,9 +69,7 @@ export function createProjectOnboardingFeed(steps: Step[]): FeedConfig {
   });
 
   const warningText =
-    getCwd() === homedir()
-      ? 'Note: You have launched claude in your home directory. For the best experience, launch it in a project directory instead.'
-      : undefined;
+    getCwd() === homedir() ? '提示：你正在主目录下启动 Claude Code。建议在项目目录中启动，体验更好。' : undefined;
 
   if (warningText) {
     lines.push({
@@ -80,7 +78,7 @@ export function createProjectOnboardingFeed(steps: Step[]): FeedConfig {
   }
 
   return {
-    title: 'Tips for getting started',
+    title: '上手指南',
     lines,
   };
 }
@@ -88,10 +86,10 @@ export function createProjectOnboardingFeed(steps: Step[]): FeedConfig {
 export function createGuestPassesFeed(): FeedConfig {
   const reward = getCachedReferrerReward();
   const subtitle = reward
-    ? `Share Claude Code and earn ${formatCreditAmount(reward)} of extra usage`
-    : 'Share Claude Code with friends';
+    ? `分享 Claude Code，可获得 ${formatCreditAmount(reward)} 额外用量`
+    : '把 Claude Code 分享给朋友';
   return {
-    title: '3 guest passes',
+    title: '3 张体验券',
     lines: [],
     customContent: {
       content: (

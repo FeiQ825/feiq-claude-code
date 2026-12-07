@@ -6,31 +6,31 @@ export function General(): React.ReactNode {
   return (
     <Box flexDirection="column" paddingY={1} gap={1}>
       <Box flexDirection="column" gap={1}>
-        <Text bold>Getting started</Text>
+        <Text bold>快速开始</Text>
         <Box flexDirection="column">
           <Text>
             <Text bold>1. </Text>
-            <Text>Ask a question or describe a task — Claude will explore your code and respond.</Text>
+            <Text>提问或描述任务 — Claude 会浏览你的代码并回应。</Text>
           </Text>
           <Text>
             <Text bold>2. </Text>
-            <Text>When Claude wants to edit files or run commands, you review and approve each action.</Text>
+            <Text>Claude 需要修改文件或执行命令时，由你逐个确认。</Text>
           </Text>
           <Text>
             <Text bold>3. </Text>
             <Text>Type </Text>
             <Text bold>/commit</Text>
-            <Text> to commit changes, </Text>
+            <Text> 提交改动，</Text>
             <Text bold>/help</Text>
-            <Text> for commands, or </Text>
+            <Text> 查看命令，或 </Text>
             <Text bold>?</Text>
-            <Text> for shortcuts.</Text>
+            <Text> 查看快捷键。</Text>
           </Text>
         </Box>
       </Box>
       <Box flexDirection="column">
         <Box>
-          <Text bold>Shortcuts</Text>
+          <Text bold>快捷键</Text>
         </Box>
         <PromptInputHelpMenu gap={2} fixedWidth={true} />
       </Box>

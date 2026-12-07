@@ -54,29 +54,29 @@ export function PromptInputHelpMenu(props: Props): React.ReactNode {
           <Text dimColor={dimColor}>/ for commands</Text>
         </Box>
         <Box>
-          <Text dimColor={dimColor}>@ for file paths</Text>
+          <Text dimColor={dimColor}>@ 引用文件</Text>
         </Box>
         <Box>
-          <Text dimColor={dimColor}>& for background</Text>
+          <Text dimColor={dimColor}>& 转入后台</Text>
         </Box>
         <Box>
-          <Text dimColor={dimColor}>/btw for side question</Text>
+          <Text dimColor={dimColor}>/btw 侧问</Text>
         </Box>
       </Box>
       <Box flexDirection="column" width={fixedWidth ? 35 : undefined}>
         <Box>
-          <Text dimColor={dimColor}>double tap esc to clear input</Text>
+          <Text dimColor={dimColor}>连按两次 esc 清空输入</Text>
         </Box>
         <Box>
           <Text dimColor={dimColor}>
-            {cycleModeShortcut} {process.env.USER_TYPE === 'ant' ? 'to cycle modes' : 'to auto-accept edits'}
+            {cycleModeShortcut} {process.env.USER_TYPE === 'ant' ? '切换模式' : '自动接受编辑'}
           </Text>
         </Box>
         <Box>
-          <Text dimColor={dimColor}>{transcriptShortcut} for verbose output</Text>
+          <Text dimColor={dimColor}>{transcriptShortcut} 查看详细输出</Text>
         </Box>
         <Box>
-          <Text dimColor={dimColor}>{todosShortcut} to toggle tasks</Text>
+          <Text dimColor={dimColor}>{todosShortcut} 切换任务列表</Text>
         </Box>
         {terminalShortcutElement}
         <Box>

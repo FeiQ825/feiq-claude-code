@@ -28,7 +28,7 @@ export function useOfficialMarketplaceNotification(): void {
       logForDebugging('Showing marketplace installation success notification');
       notifs.push({
         key: 'marketplace-installed',
-        jsx: <Text color="success">✓ Anthropic marketplace installed · /plugin to see available plugins</Text>,
+        jsx: <Text color="success">✓ Anthropic 插件市场已安装 · 用 /plugin 查看可用插件</Text>,
         priority: 'immediate',
         timeoutMs: 7000,
       });
