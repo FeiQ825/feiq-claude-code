@@ -138,7 +138,7 @@ export function getFilePermissionOptions({
       if (operationType === 'read') {
         sessionLabel = (
           <Text>
-            Yes, allow reading from <Text bold>{dirName}/</Text> during this session
+            是，允许读取 <Text bold>{dirName}/</Text> during this session
           </Text>
         );
       } else {

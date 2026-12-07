@@ -65,7 +65,7 @@ export function WebFetchPermissionRequest({
     result.push({
       label: (
         <Text>
-          No, and tell Claude what to do differently <Text bold>(esc)</Text>
+          否，并告诉 Claude 换种做法 <Text bold>(esc)</Text>
         </Text>
       ),
       value: 'no',

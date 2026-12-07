@@ -51,7 +51,7 @@ export function FileEditPermissionRequest(props: PermissionRequestProps): React.
       subtitle={relative(getCwd(), file_path)}
       question={
         <Text>
-          Do you want to make this edit to <Text bold>{basename(file_path)}</Text>?
+          是否对以下文件进行此编辑： <Text bold>{basename(file_path)}</Text>?
         </Text>
       }
       content={

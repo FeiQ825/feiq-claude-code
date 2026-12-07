@@ -118,7 +118,7 @@ export function ModelPicker({
         {
           value: initial,
           label: modelDisplayString(initial),
-          description: 'Current model',
+          description: '当前模型',
         },
       ];
     }

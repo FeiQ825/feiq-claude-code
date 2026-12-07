@@ -90,7 +90,7 @@ function ComputerUseTccPanel({
   }
 
   return (
-    <Dialog title="Computer Use needs macOS permissions" onCancel={onDone}>
+    <Dialog title="Computer Use 需要 macOS 权限" onCancel={onDone}>
       <Box flexDirection="column" paddingX={1} paddingY={1} gap={1}>
         <Box flexDirection="column">
           <Text>
@@ -139,13 +139,13 @@ function ComputerUseAppListPanel({ request, onDone }: ComputerUseApprovalProps):
   const options = useMemo<OptionWithDescription<AppListOption>[]>(
     () => [
       {
-        label: `Allow for this session (${checked.size} ${plural(checked.size, 'app')})`,
+        label: `本次会话允许 (${checked.size} ${plural(checked.size, 'app')})`,
         value: 'allow_all',
       },
       {
         label: (
           <Text>
-            Deny, and tell Claude what to do differently <Text bold>(esc)</Text>
+            拒绝，并告诉 Claude what to do differently <Text bold>(esc)</Text>
           </Text>
         ),
         value: 'deny',
@@ -186,7 +186,7 @@ function ComputerUseAppListPanel({ request, onDone }: ComputerUseApprovalProps):
   }
 
   return (
-    <Dialog title="Computer Use wants to control these apps" onCancel={() => respond(false)}>
+    <Dialog title="Computer Use 想要控制这些应用" onCancel={() => respond(false)}>
       <Box flexDirection="column" paddingX={1} paddingY={1} gap={1}>
         {request.reason ? <Text dimColor>{request.reason}</Text> : null}
 

@@ -37,7 +37,7 @@ export function buildSandboxProperties(): Property[] {
 
   return [
     {
-      label: 'Bash Sandbox',
+      label: 'Bash 沙箱',
       value: isSandboxed ? 'Enabled' : 'Disabled',
     },
   ];
@@ -133,14 +133,14 @@ export function buildMcpProperties(clients: MCPServerConnection[] = [], theme: T
     else byState.failed++;
   }
   const parts: string[] = [];
-  if (byState.connected) parts.push(color('success', theme)(`${byState.connected} connected`));
-  if (byState.needsAuth) parts.push(color('warning', theme)(`${byState.needsAuth} need auth`));
-  if (byState.pending) parts.push(color('inactive', theme)(`${byState.pending} pending`));
-  if (byState.failed) parts.push(color('error', theme)(`${byState.failed} failed`));
+  if (byState.connected) parts.push(color('success', theme)(`${byState.connected} 已连接`));
+  if (byState.needsAuth) parts.push(color('warning', theme)(`${byState.needsAuth} 需要认证`));
+  if (byState.pending) parts.push(color('inactive', theme)(`${byState.pending} 等待中`));
+  if (byState.failed) parts.push(color('error', theme)(`${byState.failed} 失败`));
 
   return [
     {
-      label: 'MCP servers',
+      label: 'MCP 服务器',
       value: `${parts.join(', ')} ${color('inactive', theme)('· /mcp')}`,
     },
   ];
@@ -207,7 +207,7 @@ export function buildSettingSourcesProperties(): Property[] {
 
   return [
     {
-      label: 'Setting sources',
+      label: '设置来源',
       value: sourceNames,
     },
   ];
@@ -252,21 +252,21 @@ export function buildAccountProperties(): Property[] {
 
   if (accountInfo.subscription) {
     properties.push({
-      label: 'Login method',
+      label: '登录方式',
       value: `${accountInfo.subscription} Account`,
     });
   }
 
   if (accountInfo.tokenSource) {
     properties.push({
-      label: 'Auth token',
+      label: '认证 token',
       value: accountInfo.tokenSource,
     });
   }
 
   if (accountInfo.apiKeySource) {
     properties.push({
-      label: 'API key',
+      label: 'API 密钥',
       value: accountInfo.apiKeySource,
     });
   }
@@ -274,13 +274,13 @@ export function buildAccountProperties(): Property[] {
   // Hide sensitive account info in demo mode
   if (accountInfo.organization && !process.env.IS_DEMO) {
     properties.push({
-      label: 'Organization',
+      label: '组织',
       value: accountInfo.organization,
     });
   }
   if (accountInfo.email && !process.env.IS_DEMO) {
     properties.push({
-      label: 'Email',
+      label: '邮箱',
       value: accountInfo.email,
     });
   }
@@ -303,7 +303,7 @@ export function buildAPIProviderProperties(): Property[] {
       openai: 'OpenAI API',
     }[apiProvider];
     properties.push({
-      label: 'API provider',
+      label: 'API 提供商',
       value: providerLabel,
     });
   }
@@ -312,7 +312,7 @@ export function buildAPIProviderProperties(): Property[] {
     const anthropicBaseUrl = process.env.ANTHROPIC_BASE_URL;
     if (anthropicBaseUrl) {
       properties.push({
-        label: 'Anthropic base URL',
+        label: 'Anthropic 基础 URL',
         value: anthropicBaseUrl,
       });
     }
@@ -320,13 +320,13 @@ export function buildAPIProviderProperties(): Property[] {
     const bedrockBaseUrl = process.env.BEDROCK_BASE_URL;
     if (bedrockBaseUrl) {
       properties.push({
-        label: 'Bedrock base URL',
+        label: 'Bedrock 基础 URL',
         value: bedrockBaseUrl,
       });
     }
 
     properties.push({
-      label: 'AWS region',
+      label: 'AWS 区域',
       value: getAWSRegion(),
     });
 
@@ -339,7 +339,7 @@ export function buildAPIProviderProperties(): Property[] {
     const vertexBaseUrl = process.env.VERTEX_BASE_URL;
     if (vertexBaseUrl) {
       properties.push({
-        label: 'Vertex base URL',
+        label: 'Vertex 基础 URL',
         value: vertexBaseUrl,
       });
     }
@@ -347,13 +347,13 @@ export function buildAPIProviderProperties(): Property[] {
     const gcpProject = process.env.ANTHROPIC_VERTEX_PROJECT_ID;
     if (gcpProject) {
       properties.push({
-        label: 'GCP project',
+        label: 'GCP 项目',
         value: gcpProject,
       });
     }
 
     properties.push({
-      label: 'Default region',
+      label: '默认区域',
       value: getDefaultVertexRegion(),
     });
 
@@ -366,7 +366,7 @@ export function buildAPIProviderProperties(): Property[] {
     const foundryBaseUrl = process.env.ANTHROPIC_FOUNDRY_BASE_URL;
     if (foundryBaseUrl) {
       properties.push({
-        label: 'Microsoft Foundry base URL',
+        label: 'Microsoft Foundry 基础 URL',
         value: foundryBaseUrl,
       });
     }
@@ -374,7 +374,7 @@ export function buildAPIProviderProperties(): Property[] {
     const foundryResource = process.env.ANTHROPIC_FOUNDRY_RESOURCE;
     if (foundryResource) {
       properties.push({
-        label: 'Microsoft Foundry resource',
+        label: 'Microsoft Foundry 资源',
         value: foundryResource,
       });
     }
@@ -387,19 +387,19 @@ export function buildAPIProviderProperties(): Property[] {
   } else if (apiProvider === 'gemini') {
     const geminiBaseUrl = process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta';
     properties.push({
-      label: 'Gemini base URL',
+      label: 'Gemini 基础 URL',
       value: geminiBaseUrl,
     });
   } else if (apiProvider === 'grok') {
     const grokBaseUrl = process.env.GROK_BASE_URL;
     properties.push({
-      label: 'Grok base URL',
+      label: 'Grok 基础 URL',
       value: grokBaseUrl,
     });
   } else if (apiProvider === 'openai') {
     const openaiBaseUrl = process.env.OPENAI_BASE_URL;
     properties.push({
-      label: 'OpenAI base URL',
+      label: 'OpenAI 基础 URL',
       value: openaiBaseUrl,
     });
   }
@@ -407,7 +407,7 @@ export function buildAPIProviderProperties(): Property[] {
   const proxyUrl = getProxyUrl();
   if (proxyUrl) {
     properties.push({
-      label: 'Proxy',
+      label: '代理',
       value: proxyUrl,
     });
   }
@@ -415,21 +415,21 @@ export function buildAPIProviderProperties(): Property[] {
   const mtlsConfig = getMTLSConfig();
   if (process.env.NODE_EXTRA_CA_CERTS) {
     properties.push({
-      label: 'Additional CA cert(s)',
+      label: '附加 CA 证书',
       value: process.env.NODE_EXTRA_CA_CERTS,
     });
   }
   if (mtlsConfig) {
     if (mtlsConfig.cert && process.env.CLAUDE_CODE_CLIENT_CERT) {
       properties.push({
-        label: 'mTLS client cert',
+        label: 'mTLS 客户端证书',
         value: process.env.CLAUDE_CODE_CLIENT_CERT,
       });
     }
 
     if (mtlsConfig.key && process.env.CLAUDE_CODE_CLIENT_KEY) {
       properties.push({
-        label: 'mTLS client key',
+        label: 'mTLS 客户端密钥',
         value: process.env.CLAUDE_CODE_CLIENT_KEY,
       });
     }

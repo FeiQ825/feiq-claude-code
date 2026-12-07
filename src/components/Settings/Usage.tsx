@@ -157,17 +157,17 @@ export function Usage(): React.ReactNode {
 
   const limits = [
     {
-      title: 'Current session',
+      title: '当前会话',
       limit: utilization.five_hour,
     },
     {
-      title: 'Current week (all models)',
+      title: '本周（所有模型）',
       limit: utilization.seven_day,
     },
     ...(showSonnetBar
       ? [
           {
-            title: 'Current week (Sonnet only)',
+            title: '本周（仅 Sonnet）',
             limit: utilization.seven_day_sonnet,
           },
         ]

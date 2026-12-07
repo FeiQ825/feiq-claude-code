@@ -7,7 +7,7 @@
  * external commands we feed those into the same fig-spec walker bash uses
  * (src/utils/shell/specPrefix.ts) — git/npm/kubectl CLIs are shell-agnostic.
  *
- * Feeds the "Yes, and don't ask again for: ___" editable input in the
+ * Feeds the "是，并且不再询问: ___" editable input in the
  * permission dialog — static extractor provides a best-guess prefix, user
  * edits it down if needed.
  */

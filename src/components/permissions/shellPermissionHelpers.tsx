@@ -70,7 +70,7 @@ function formatPathList(paths: string[]): ReactNode {
 }
 
 /**
- * Generate the label for the "Yes, and apply suggestions" option in shell
+ * Generate the label for the "是，并应用建议" option in shell
  * permission dialogs (Bash, PowerShell). Parametrized by the shell tool name
  * and an optional command transform (e.g., Bash strips output redirections so
  * filenames don't show as commands).
@@ -117,14 +117,14 @@ export function generateShellSuggestionsLabel(
       const dirName = basename(firstPath) || firstPath;
       return (
         <Text>
-          Yes, allow reading from <Text bold>{dirName}</Text>
-          {sep} from this project
+          是，允许读取 <Text bold>{dirName}</Text>
+          {sep} （本项目）
         </Text>
       );
     }
 
     // Multiple read paths
-    return <Text>Yes, allow reading from {formatPathList(readPaths)} from this project</Text>;
+    return <Text>是，允许读取 {formatPathList(readPaths)} （本项目）</Text>;
   }
 
   if (hasDirectories && !hasReadPaths && !hasCommands) {
@@ -134,21 +134,21 @@ export function generateShellSuggestionsLabel(
       const dirName = basename(firstDir) || firstDir;
       return (
         <Text>
-          Yes, and always allow access to <Text bold>{dirName}</Text>
-          {sep} from this project
+          是，并始终允许访问 <Text bold>{dirName}</Text>
+          {sep} （本项目）
         </Text>
       );
     }
 
     // Multiple directories
-    return <Text>Yes, and always allow access to {formatPathList(directories)} from this project</Text>;
+    return <Text>是，并始终允许访问 {formatPathList(directories)} （本项目）</Text>;
   }
 
   if (hasCommands && !hasDirectories && !hasReadPaths) {
     // Only shell command permissions
     return (
       <Text>
-        {"Yes, and don't ask again for "}
+        {'是，并且不再询问 '}
         {commandListDisplayTruncated(shellCommands)} commands in <Text bold>{getOriginalCwd()}</Text>
       </Text>
     );
@@ -160,7 +160,7 @@ export function generateShellSuggestionsLabel(
     const allPaths = [...directories, ...readPaths];
     if (hasDirectories && hasReadPaths) {
       // Mixed - use generic "access to"
-      return <Text>Yes, and always allow access to {formatPathList(allPaths)} from this project</Text>;
+      return <Text>是，并始终允许访问 {formatPathList(allPaths)} （本项目）</Text>;
     }
   }
 
@@ -172,7 +172,7 @@ export function generateShellSuggestionsLabel(
     if (allPaths.length === 1 && shellCommands.length === 1) {
       return (
         <Text>
-          Yes, and allow access to {formatPathList(allPaths)} and {commandListDisplayTruncated(shellCommands)} commands
+          是，并允许访问 {formatPathList(allPaths)} and {commandListDisplayTruncated(shellCommands)} commands
         </Text>
       );
     }

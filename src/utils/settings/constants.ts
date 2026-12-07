@@ -84,7 +84,7 @@ export function getSettingSourceDisplayNameLowercase(
     case 'policySettings':
       return 'enterprise managed settings'
     case 'cliArg':
-      return 'CLI argument'
+      return 'CLI 参数'
     case 'command':
       return 'command configuration'
     case 'session':
@@ -102,21 +102,21 @@ export function getSettingSourceDisplayNameCapitalized(
 ): string {
   switch (source) {
     case 'userSettings':
-      return 'User settings'
+      return '用户设置'
     case 'projectSettings':
-      return 'Shared project settings'
+      return '共享项目设置'
     case 'localSettings':
-      return 'Project local settings'
+      return '项目本地设置'
     case 'flagSettings':
-      return 'Command line arguments'
+      return '命令行参数'
     case 'policySettings':
-      return 'Enterprise managed settings'
+      return '企业托管设置'
     case 'cliArg':
-      return 'CLI argument'
+      return 'CLI 参数'
     case 'command':
-      return 'Command configuration'
+      return '命令配置'
     case 'session':
-      return 'Current session'
+      return '当前会话'
   }
 }
 

@@ -80,7 +80,7 @@ export function ThinkingToggle({ currentValue, onSelect, onCancel, isMidConversa
               Changing thinking mode mid-conversation will increase latency and may reduce quality. For best results,
               set this at the start of a session.
             </Text>
-            <Text color="warning">Do you want to proceed?</Text>
+            <Text color="warning">是否继续？</Text>
           </Box>
         ) : (
           <Box flexDirection="column" marginBottom={1}>

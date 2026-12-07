@@ -243,10 +243,10 @@ function ShowModelAndClose({ onDone }: { onDone: (result?: string) => void }): R
 
   if (mainLoopModelForSession) {
     onDone(
-      `Current model: ${chalk.bold(renderModelLabel(mainLoopModelForSession))} (session override from plan mode)\nBase model: ${displayModel}${effortInfo}`,
+      `当前模型: ${chalk.bold(renderModelLabel(mainLoopModelForSession))} (session override from plan mode)\nBase model: ${displayModel}${effortInfo}`,
     );
   } else {
-    onDone(`Current model: ${displayModel}${effortInfo}`);
+    onDone(`当前模型: ${displayModel}${effortInfo}`);
   }
 
   return null;

@@ -60,7 +60,7 @@ export function SandboxPermissionRequest({
     {
       label: (
         <Text>
-          No, and tell Claude what to do differently <Text bold>(esc)</Text>
+          否，并告诉 Claude 换种做法 <Text bold>(esc)</Text>
         </Text>
       ),
       value: 'no',
@@ -75,7 +75,7 @@ export function SandboxPermissionRequest({
           <Text> {host}</Text>
         </Box>
         <Box marginTop={1}>
-          <Text>Do you want to allow this connection?</Text>
+          <Text>是否允许此连接？</Text>
         </Box>
         <Box>
           <Select

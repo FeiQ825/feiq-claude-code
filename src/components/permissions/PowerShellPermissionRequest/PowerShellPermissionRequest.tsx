@@ -241,7 +241,7 @@ export function PowerShellPermissionRequest(props: PermissionRequestProps): Reac
                 <Text color="warning">{destructiveWarning}</Text>
               </Box>
             )}
-            <Text>Do you want to proceed?</Text>
+            <Text>是否继续？</Text>
             <Select
               options={options}
               inlineDescriptions

@@ -62,10 +62,10 @@ export function Settings({ onClose, context, defaultTab }: Props): React.ReactNo
   });
 
   const tabs = [
-    <Tab key="status" title="Status">
+    <Tab key="status" title="状态">
       <Status context={context} diagnosticsPromise={diagnosticsPromise} />
     </Tab>,
-    <Tab key="config" title="Config">
+    <Tab key="config" title="设置">
       <Suspense fallback={null}>
         <Config
           context={context}
@@ -76,7 +76,7 @@ export function Settings({ onClose, context, defaultTab }: Props): React.ReactNo
         />
       </Suspense>
     </Tab>,
-    <Tab key="usage" title="Usage">
+    <Tab key="usage" title="用量">
       <Usage />
     </Tab>,
   ];

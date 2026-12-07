@@ -1,7 +1,7 @@
 import * as React from 'react';
 import type { KeybindingAction, KeybindingContextName } from '../keybindings/types.js';
 import { useShortcutDisplay } from '../keybindings/useShortcutDisplay.js';
-import { KeyboardShortcutHint } from '@anthropic/ink';
+import { KeyboardShortcutHint, Text } from '@anthropic/ink';
 
 type Props = {
   /** The keybinding action (e.g., 'app:toggleTranscript') */
@@ -39,5 +39,13 @@ export function ConfigurableShortcutHint({
   bold,
 }: Props): React.ReactNode {
   const shortcut = useShortcutDisplay(action, context, fallback);
+  // 中文描述直接渲染，避免出现 "Esc to 取消" 这种中英混排
+  if (/[\u4e00-\u9fa5]/.test(description)) {
+    return (
+      <Text dimColor>
+        {shortcut} {description}
+      </Text>
+    );
+  }
   return <KeyboardShortcutHint shortcut={shortcut} action={description} parens={parens} bold={bold} />;
 }

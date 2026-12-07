@@ -43,7 +43,7 @@ const DEFAULT_PLACEHOLDERS: Record<FeedbackType, string> = {
  * Shared component for permission prompts with optional feedback input.
  *
  * Handles:
- * - "Do you want to proceed?" question with optional Tab hint
+ * - "是否继续？" question with optional Tab hint
  * - Feature flag check for feedback capability
  * - Input mode toggling (Tab to expand feedback input)
  * - Analytics events for feedback interactions
@@ -53,7 +53,7 @@ export function PermissionPrompt<T extends string>({
   options,
   onSelect,
   onCancel,
-  question = 'Do you want to proceed?',
+  question = '是否继续？',
   toolAnalyticsContext,
 }: PermissionPromptProps<T>): React.ReactNode {
   const setAppState = useSetAppState();
