@@ -54,7 +54,7 @@ export function Dialog({
     <Text>Press {exitState.keyName} again to exit</Text>
   ) : (
     <Byline>
-      <KeyboardShortcutHint shortcut="Enter" action="confirm" />
+      <KeyboardShortcutHint shortcut="Enter" action="确认" />
       <ConfigurableShortcutHint action="confirm:no" context="Confirmation" fallback="Esc" description="cancel" />
     </Byline>
   );

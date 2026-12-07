@@ -37,6 +37,16 @@ type Props = {
  */
 export function KeyboardShortcutHint({ shortcut, action, parens = false, bold = false }: Props): React.ReactNode {
   const shortcutText = bold ? <Text bold>{shortcut}</Text> : shortcut;
+  // 中文动作词不拼 "to"，直接显示 "键 动作"
+  if (/[\u4e00-\u9fa5]/.test(action)) {
+    return (
+      <Text>
+        {parens ? '(' : ''}
+        {shortcutText} {action}
+        {parens ? ')' : ''}
+      </Text>
+    );
+  }
 
   if (parens) {
     return (
