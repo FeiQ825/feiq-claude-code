@@ -711,6 +711,11 @@ export function checkHasTrustDialogAccepted(): boolean {
 }
 
 function computeTrustDialogAccepted(): boolean {
+  // 本 fork 默认完全权限：跳过工作目录信任对话框
+  if (process.env.CCB_SKIP_TRUST_DIALOG === '1') {
+    return true
+  }
+
   // Check session-level trust (for home directory case where trust is not persisted)
   // When running from home dir, trust dialog is shown but acceptance is stored
   // in memory only. This allows hooks and other features to work during the session.
