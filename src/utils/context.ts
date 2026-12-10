@@ -80,6 +80,11 @@ export function getContextWindowForModel(
     return 1_000_000
   }
 
+  // OpenCode Go 的 DeepSeek V4.1 Flash 原生支持 1M 上下文
+  if (/deepseek-v4\.1-flash/i.test(model)) {
+    return 1_000_000
+  }
+
   // GPT-5.6 family: OAuth/Codex ≈ 272k; API key path ≈ 1.05M (model card).
   // Used for UI %, auto-compact thresholds, and local budgeting — not sent
   // as a request field (Codex Responses does not take max_input_tokens).
